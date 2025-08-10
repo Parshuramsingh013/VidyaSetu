@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+openai
+langchain
+langgraph
+langchain-community
+langchain-openai
+yt-dlp
+tiktoken
+google-api-python-client
+pytube
+isodate
